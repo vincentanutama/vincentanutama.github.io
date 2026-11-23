@@ -35,7 +35,7 @@ I use insights from organizational economics, political economy, and public fina
 
   &nbsp;
 
-  [**The Social Fabric of Corruption: A Field Experiment in Congo’s Public Transport**](https://www.dropbox.com/scl/fi/nwgn9rxju8sk1wlau8khp/Social-Fabric-of-Corruption.pdf)
+  [**The Social Fabric of Corruption: A Field Experiment in Congo’s Public Transport**](files/drc-police.pdf)
 
 (with Aimable Lameke, Albert Malukisa, [Raúl Sánchez de la Sierra](https://raulsanchezdelasierra.com), and [Kristof Titeca](https://kristoftiteca.be))
   
@@ -53,13 +53,13 @@ Revision requested at _Journal of Public Economics_
 
   &nbsp; 
   
-  [**State Expansion and Social Responses in the Democratic Republic of the Congo**](https://soerenhenn.com/files/Henn_StateExpansion.pdf) 
+  [**State Expansion and Social Responses in the Democratic Republic of the Congo**](files/drc-stateexpansion.pdf)
   
   (with [Soeren Henn](http://soerenhenn.com))
   
   &nbsp; 
   
-  [**Climatic Constraints on Aggregate Economic Output**](files/BurkeTanutama2019climatic.pdf) 
+  [**Climatic Constraints on Aggregate Economic Output**](files/subnational-climate.pdf)
   
   (with [Marshall Burke](https://web.stanford.edu/~mburke/)) 
   
@@ -73,12 +73,12 @@ Revision requested at _Journal of Public Economics_
 # Selected Work in Progress
 
   &nbsp;
-
-###### The Organization of Economic Rents among Political Elites
+  
+###### The Institutional Determinants of Political Selection
 
   &nbsp; 
-  
-###### The Effects of Political Competition on Candidate Selection
+
+###### The Organization of Economic Rents among Political Elites
 
   &nbsp; 
   
